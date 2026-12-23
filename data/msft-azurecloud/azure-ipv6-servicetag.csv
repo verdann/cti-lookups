@@ -2969,6 +2969,15 @@ AzureCloud,2603:1063:4b::/55
 AzureCloud,2603:1063:4c::/55
 AzureCloud,2603:1063:4d::/56
 AzureCloud,2603:1063:4e::/56
+AzureCloud,2603:1063:4f::/56
+AzureCloud,2603:1063:50::/56
+AzureCloud,2603:1063:51::/56
+AzureCloud,2603:1063:52::/56
+AzureCloud,2603:1063:53::/56
+AzureCloud,2603:1063:54::/56
+AzureCloud,2603:1063:55::/56
+AzureCloud,2603:1063:56::/56
+AzureCloud,2603:1063:57::/56
 AzureCloud,2603:1063:ff::/48
 AzureCloud,2603:1063:100::/55
 AzureCloud,2603:1063:100:200::/56
@@ -3514,6 +3523,7 @@ AzureCloud.australiacentral,2603:1061:1600:c000::/60
 AzureCloud.australiacentral,2603:1061:1725::/48
 AzureCloud.australiacentral,2603:1061:2010:23::/64
 AzureCloud.australiacentral,2603:1061:2011:23::/64
+AzureCloud.australiacentral,2603:1063:51::/56
 AzureCloud.australiacentral,2603:1063:637::/56
 AzureCloud.australiacentral,2603:1063:2001:c000::/60
 AzureCloud.australiacentral,2603:1063:2202:c::/64
@@ -3539,6 +3549,7 @@ AzureCloud.australiacentral2,2603:1061:1600:c010::/60
 AzureCloud.australiacentral2,2603:1061:1723::/48
 AzureCloud.australiacentral2,2603:1061:2010:21::/64
 AzureCloud.australiacentral2,2603:1061:2011:21::/64
+AzureCloud.australiacentral2,2603:1063:52::/56
 AzureCloud.australiacentral2,2603:1063:2001:c010::/60
 AzureCloud.australiacentral2,2603:1063:2202:28::/64
 AzureCloud.australiacentral2,2603:1063:241a::/48
@@ -3669,6 +3680,7 @@ AzureCloud.austriaeast,2603:1061:2002:c800::/57
 AzureCloud.austriaeast,2603:1061:2004:c800::/57
 AzureCloud.austriaeast,2603:1061:2010:3d::/64
 AzureCloud.austriaeast,2603:1061:2011:3d::/64
+AzureCloud.austriaeast,2603:1063:54::/56
 AzureCloud.austriaeast,2603:1063:13a::/56
 AzureCloud.austriaeast,2603:1063:633::/56
 AzureCloud.austriaeast,2603:1063:703::/56
@@ -3703,6 +3715,7 @@ AzureCloud.belgiumcentral,2603:1061:1600:a010::/60
 AzureCloud.belgiumcentral,2603:1061:173f::/48
 AzureCloud.belgiumcentral,2603:1061:2010:3f::/64
 AzureCloud.belgiumcentral,2603:1061:2011:3f::/64
+AzureCloud.belgiumcentral,2603:1063:4f::/56
 AzureCloud.belgiumcentral,2603:1063:63a::/56
 AzureCloud.belgiumcentral,2603:1063:2001:a010::/60
 AzureCloud.belgiumcentral,2a01:111:f403:c21a::/64
@@ -4221,9 +4234,8 @@ AzureCloud.centralus,2603:1030:9:8b0::/61
 AzureCloud.centralus,2603:1030:9:8b8::/63
 AzureCloud.centralus,2603:1030:9:8bf::/64
 AzureCloud.centralus,2603:1030:9:8c0::/58
-AzureCloud.centralus,2603:1030:9:900::/60
-AzureCloud.centralus,2603:1030:9:910::/61
-AzureCloud.centralus,2603:1030:9:918::/62
+AzureCloud.centralus,2603:1030:9:900::/59
+AzureCloud.centralus,2603:1030:9:920::/63
 AzureCloud.centralus,2603:1030:a::/47
 AzureCloud.centralus,2603:1030:d::/48
 AzureCloud.centralus,2603:1030:10::/47
@@ -4380,6 +4392,7 @@ AzureCloud.centraluseuap,2603:1061:1703::/48
 AzureCloud.centraluseuap,2603:1061:2010:1e::/64
 AzureCloud.centraluseuap,2603:1061:2011:1e::/64
 AzureCloud.centraluseuap,2603:1063:39::/48
+AzureCloud.centraluseuap,2603:1063:57::/56
 AzureCloud.centraluseuap,2603:1063:407::/56
 AzureCloud.centraluseuap,2603:1063:734:100::/64
 AzureCloud.centraluseuap,2603:1063:2001:b030::/60
@@ -5312,6 +5325,7 @@ AzureCloud.eastus2euap,2603:1061:1702::/48
 AzureCloud.eastus2euap,2603:1061:2010:1d::/64
 AzureCloud.eastus2euap,2603:1061:2011:1d::/64
 AzureCloud.eastus2euap,2603:1063:26::/56
+AzureCloud.eastus2euap,2603:1063:56::/56
 AzureCloud.eastus2euap,2603:1063:126::/55
 AzureCloud.eastus2euap,2603:1063:126:200::/64
 AzureCloud.eastus2euap,2603:1063:226::/55
@@ -5341,14 +5355,15 @@ AzureCloud.eastus3,2603:1037:1:2e0::/59
 AzureCloud.eastus3,2603:1061:101a::/56
 AzureCloud.eastus3,2603:1061:101a:100::/57
 AzureCloud.eastus3,2603:1061:101a:180::/58
-AzureCloud.eastus3,2603:1061:101a:1c0::/60
-AzureCloud.eastus3,2603:1061:101a:1d0::/61
-AzureCloud.eastus3,2603:1061:101a:1d8::/63
+AzureCloud.eastus3,2603:1061:101a:1c0::/59
+AzureCloud.eastus3,2603:1061:101a:1e0::/60
+AzureCloud.eastus3,2603:1061:101a:1f0::/64
 AzureCloud.eastus3,2603:1061:1312:4000::/54
 AzureCloud.eastus3,2603:1061:13f2:3100::/56
 AzureCloud.eastus3,2603:1061:1600:b070::/60
 AzureCloud.eastus3,2603:1061:174c::/62
 AzureCloud.eastus3,2603:1061:2011:47::/64
+AzureCloud.eastus3,2603:1063:53::/56
 AzureCloud.eastus3,2603:1063:2001:b070::/60
 AzureCloud.eastus3,2603:1063:2202:6c::/64
 AzureCloud.eastus3,2a01:111:f403:c10b::/64
@@ -5467,6 +5482,7 @@ AzureCloud.indiasouthcentral,2603:1061:1600:9020::/60
 AzureCloud.indiasouthcentral,2603:1061:1741::/48
 AzureCloud.indiasouthcentral,2603:1061:2010:41::/64
 AzureCloud.indiasouthcentral,2603:1061:2011:41::/64
+AzureCloud.indiasouthcentral,2603:1063:50::/56
 AzureCloud.indiasouthcentral,2603:1063:2001:9020::/60
 AzureCloud.indiasouthcentral,2603:1063:2202:70::/64
 AzureCloud.indiasouthcentral,2a01:111:f403:c418::/64
@@ -5610,7 +5626,7 @@ AzureCloud.italynorth,2603:1061:100b:100::/57
 AzureCloud.italynorth,2603:1061:100b:180::/59
 AzureCloud.italynorth,2603:1061:100b:1a0::/60
 AzureCloud.italynorth,2603:1061:100b:1b0::/62
-AzureCloud.italynorth,2603:1061:100b:1b4::/64
+AzureCloud.italynorth,2603:1061:100b:1b4::/63
 AzureCloud.italynorth,2603:1061:1311:1c00::/54
 AzureCloud.italynorth,2603:1061:13f1:1d00::/56
 AzureCloud.italynorth,2603:1061:1600:a080::/60
@@ -5928,8 +5944,8 @@ AzureCloud.malaysiawest,2603:1047:1::/59
 AzureCloud.malaysiawest,2603:1061:100d::/56
 AzureCloud.malaysiawest,2603:1061:100d:100::/60
 AzureCloud.malaysiawest,2603:1061:100d:110::/61
-AzureCloud.malaysiawest,2603:1061:100d:118::/63
-AzureCloud.malaysiawest,2603:1061:100d:11a::/64
+AzureCloud.malaysiawest,2603:1061:100d:118::/62
+AzureCloud.malaysiawest,2603:1061:100d:11c::/63
 AzureCloud.malaysiawest,2603:1061:1310:2400::/54
 AzureCloud.malaysiawest,2603:1061:13f0:2500::/56
 AzureCloud.malaysiawest,2603:1061:1600:90d0::/60
@@ -6555,9 +6571,10 @@ AzureCloud.southcentralus,2603:1030:804:540::/58
 AzureCloud.southcentralus,2603:1030:804:580::/57
 AzureCloud.southcentralus,2603:1030:804:600::/57
 AzureCloud.southcentralus,2603:1030:804:680::/59
-AzureCloud.southcentralus,2603:1030:804:6a0::/62
-AzureCloud.southcentralus,2603:1030:804:6a4::/63
-AzureCloud.southcentralus,2603:1030:804:6a6::/64
+AzureCloud.southcentralus,2603:1030:804:6a0::/60
+AzureCloud.southcentralus,2603:1030:804:6b0::/61
+AzureCloud.southcentralus,2603:1030:804:6b8::/62
+AzureCloud.southcentralus,2603:1030:804:6bc::/64
 AzureCloud.southcentralus,2603:1030:805::/48
 AzureCloud.southcentralus,2603:1030:806::/47
 AzureCloud.southcentralus,2603:1030:809::/48
@@ -6737,8 +6754,8 @@ AzureCloud.southeastus5,2603:1037:1:2a0::/59
 AzureCloud.southeastus5,2603:1061:1019::/56
 AzureCloud.southeastus5,2603:1061:1019:100::/59
 AzureCloud.southeastus5,2603:1061:1019:120::/60
-AzureCloud.southeastus5,2603:1061:1019:130::/63
-AzureCloud.southeastus5,2603:1061:1019:132::/64
+AzureCloud.southeastus5,2603:1061:1019:130::/62
+AzureCloud.southeastus5,2603:1061:1019:134::/64
 AzureCloud.southeastus5,2603:1061:1312:5c00::/54
 AzureCloud.southeastus5,2603:1061:1600:b120::/60
 AzureCloud.southeastus5,2603:1061:174b::/63
@@ -6868,7 +6885,9 @@ AzureCloud.spaincentral,2603:1061:1008:b8::/62
 AzureCloud.spaincentral,2603:1061:1008:c0::/58
 AzureCloud.spaincentral,2603:1061:1008:100::/58
 AzureCloud.spaincentral,2603:1061:1008:140::/59
-AzureCloud.spaincentral,2603:1061:1008:160::/64
+AzureCloud.spaincentral,2603:1061:1008:160::/60
+AzureCloud.spaincentral,2603:1061:1008:170::/61
+AzureCloud.spaincentral,2603:1061:1008:178::/63
 AzureCloud.spaincentral,2603:1061:1311:3400::/54
 AzureCloud.spaincentral,2603:1061:13f1:3500::/56
 AzureCloud.spaincentral,2603:1061:1600:a0f0::/60
@@ -6926,6 +6945,7 @@ AzureCloud.swedencentral,2603:1061:2004:8000::/57
 AzureCloud.swedencentral,2603:1061:2010:2e::/64
 AzureCloud.swedencentral,2603:1061:2011:2e::/64
 AzureCloud.swedencentral,2603:1063:7::/56
+AzureCloud.swedencentral,2603:1063:55::/56
 AzureCloud.swedencentral,2603:1063:118::/55
 AzureCloud.swedencentral,2603:1063:118:200::/56
 AzureCloud.swedencentral,2603:1063:218::/55
